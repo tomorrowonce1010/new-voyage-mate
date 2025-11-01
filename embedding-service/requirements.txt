@@ -1,5 +1,5 @@
 # core dependencies
-sentence-transformers==2.6.1
+sentence-transformers==5.1.2
 # choose torch variant; this is CPU build. Replace with torch==2.2.0+cu118 etc. if you have a matching CUDA toolkit
 torch>=2.6.0  # 升级以满足安全要求 CVE-2025-32434
 
